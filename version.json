@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.0.0",
-  "download_url": "https://github.com/Leora112/ToPortrait/releases/download/v1.0.0/ToPortrait-Windows-v1.0.0.zip",
-  "download_url_mac": "https://github.com/Leora112/ToPortrait/releases/download/v1.0.0/ToPortrait-Mac-v1.0.0.zip",
-  "notes": "首个公开版本：横屏转9:16竖屏、自动跟随人物、保留原声；产品算法已切换为定期重回中轴版",
+  "latest_version": "1.1.0",
+  "download_url": "https://github.com/Leora112/ToPortrait/releases/download/v1.1.0/ToPortrait-Windows-v1.1.0.zip",
+  "download_url_mac": "https://github.com/Leora112/ToPortrait/releases/download/v1.1.0/ToPortrait-Mac-v1.1.0.zip",
+  "notes": "新增：启动时自动检查新版本并提示更新",
   "force_update": false,
   "min_version": "1.0.0"
 }
