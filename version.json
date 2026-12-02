@@ -1,8 +1,8 @@
 {
-  "latest_version": "1.1.0",
-  "download_url": "https://github.com/Leora112/ToPortrait/releases/download/v1.1.0/ToPortrait-Windows-v1.1.0.zip",
-  "download_url_mac": "https://github.com/Leora112/ToPortrait/releases/download/v1.1.0/ToPortrait-Mac-v1.1.0.zip",
-  "notes": "新增：启动时自动检查新版本并提示更新",
+  "latest_version": "1.1.1",
+  "download_url": "https://github.com/Leora112/ToPortrait/releases/download/v1.1.1/ToPortrait-Windows-v1.1.1.zip",
+  "download_url_mac": "https://github.com/Leora112/ToPortrait/releases/download/v1.1.1/ToPortrait-Mac-v1.1.1.zip",
+  "notes": "修复：Mac 安装包权限问题（安装脚本现在可直接双击运行）",
   "force_update": false,
   "min_version": "1.0.0"
 }
